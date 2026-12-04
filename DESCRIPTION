@@ -1,0 +1,22 @@
+Package: DermAppVisual.DSNeuralRNAS
+Type: Package
+Title: Visual Exploratory Learning for DermApp within DSNeuralRNAS
+Version: 0.1.0
+Authors@R: person(given = "Ruben Alexander", family = "More Valencia", role = c("aut", "cre"), email = "rmorev@unp.edu.pe")
+Description: Base R package for exploratory visual learning with RGB images in the DSNeuralRNAS ecosystem. It prepares DERM12345 metadata, extracts compact visual features, builds a visual coherence matrix, evaluates simple comparative models, applies adaptive decision policies, detects review frontiers, and exports ADTR-oriented traceability tables. The package is academic and exploratory; it does not provide clinical diagnosis.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 4.1.0)
+Imports:
+    stats,
+    utils
+Suggests:
+    png,
+    jpeg,
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

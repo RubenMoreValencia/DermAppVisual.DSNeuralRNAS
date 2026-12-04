@@ -1,0 +1,11 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^deployment$
+^repository_docs$
+^evidence$
+^\.github$
+^\.gitignore$
+^\.gitattributes$
+^LICENSE\.md$
+^CITATION\.cff$
+^scripts$

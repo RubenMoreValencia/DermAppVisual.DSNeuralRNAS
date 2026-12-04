@@ -1,0 +1,7 @@
+Title: DermAppVisual DSNeuralRNAS Shiny Deploy
+Version: 0.2.6
+Imports:
+    shiny,
+    png,
+    jpeg
+Encoding: UTF-8

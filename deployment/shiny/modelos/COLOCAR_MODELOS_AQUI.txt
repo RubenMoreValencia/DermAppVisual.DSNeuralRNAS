@@ -1,0 +1,6 @@
+Copiar aqui antes de publicar:
+
+1. modelo_dermappvisual_base_completa_png128_v021.rds
+2. modelo_dermappvisual_operativo_desbalance_v024.rds
+
+No incluir la base DERM12345 ni la carpeta completa de imagenes PNG128.
